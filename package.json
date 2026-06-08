@@ -1,0 +1,17 @@
+{
+    "name": "src",
+    "version": "1.0.0",
+    "main": "index.js",
+
+    "script": {
+        "start": "node ./node_modules/json-server/lib/cli/bin.js --watch ./data/db.json --static ./public",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords":[],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "dependencies": {
+        "json-server": "^0.17.4"
+    }
+}
